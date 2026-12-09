@@ -23,23 +23,47 @@
 <!-- ============ WHAT AI CAN'T REPLACE ============ -->
 <h2 align="center">
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="32" />
-  What AI Can't Replace
+  My Superpowers: Skills AI Can't Replace
 </h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F59E0B&center=true&vCenter=true&width=650&lines=AI+writes+code.+I+deliver+solutions.;AI+is+my+tool%2C+not+my+replacement.;15%2B+years+of+judgment+can't+be+prompted." alt="AI vs human" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=700&lines=E-commerce+Domain+Expertise;Solution+Architecture;Product+Thinking;Integration+Debugging;AI+Output+Verification;Client+Empathy+%26+Ownership" alt="Superpowers" />
 </p>
 
-| 🧠 Human edge | Why it matters |
-| --- | --- |
-| **15+ years of judgment** | I know which shortcut will break in production and which one is safe, because I've seen both |
-| **Understanding the business** | I turn a client's goal ("sell more", "ship faster") into the right technical plan, not just the code they asked for |
-| **Real-world integrations** | Amazon, Etsy, Wayfair and warehouse APIs fail in ways no doc describes; I've debugged them live |
-| **Client trust & communication** | Clear updates, honest timelines and owning the result, as my client reviews show |
-| **Architecture decisions** | Choosing the stack, data model and trade-offs that a store will live with for years |
-| **Accountability** | When something breaks at 2 AM before a sale, a person who cares fixes it |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/🛒_E--commerce_Domain_Expertise-7F00FF?style=for-the-badge" /><br/>
+      15+ years inside real stores: checkout, inventory, fulfilment and marketplace rules. AI knows syntax; I know how online businesses actually make money.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/🏗️_Solution_Architecture-3a7bd5?style=for-the-badge" /><br/>
+      Choosing the stack, data model and trade-offs a business will live with for years, across .NET, Angular, React, Shopify and WooCommerce.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/🎯_Product_Thinking-00B4D8?style=for-the-badge" /><br/>
+      Asking the right questions before writing code, and turning "sell more" into features that move conversions.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/🔌_Integration_Debugging-F59E0B?style=for-the-badge" /><br/>
+      Amazon, Etsy, Wayfair, ShipStation and warehouse APIs fail in ways no doc describes. I've traced and fixed them in production.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/🔍_AI_Output_Verification-A855F7?style=for-the-badge" /><br/>
+      I use AI every day and review 100% of what it writes. Experience is what tells good generated code from dangerous code.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/🤝_Client_Empathy_%26_Ownership-EC4899?style=for-the-badge" /><br/>
+      Clear updates, honest timelines and owning the result end to end. My client reviews say it better than I can.
+    </td>
+  </tr>
+</table>
 
-<p align="center"><b>I use AI to move faster. Experience decides where to go.</b></p>
+<p align="center"><b>⚡ AI makes me faster. These skills make me the one you trust with your business. ⚡</b></p>
 
 <img src="assets/divider.svg" width="100%" />
 
