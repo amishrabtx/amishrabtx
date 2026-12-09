@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+  <defs>
+    <!-- Background gradient that slowly shifts colour -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F00FF">
+        <animate attributeName="stop-color" values="#7F00FF;#3a7bd5;#7F00FF" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00D2FF">
+        <animate attributeName="stop-color" values="#00D2FF;#7F00FF;#00D2FF" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font: 700 54px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #fff; animation: fadeIn 1.5s ease-out both; }
+    .subtitle { font: 500 20px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e0f7ff; animation: fadeIn 1.5s ease-out 0.6s both; }
+    .star { fill: #fff; animation: twinkle 2s ease-in-out infinite; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+  </style>
+
+  <!-- Wavy banner shape -->
+  <path fill="url(#bg)" d="M0 0 H1000 V170 Q875 210 750 175 T500 175 T250 175 T0 170 Z" />
+
+  <!-- Twinkling stars -->
+  <circle class="star" cx="80" cy="40" r="2" />
+  <circle class="star" cx="220" cy="120" r="1.5" style="animation-delay: 0.5s" />
+  <circle class="star" cx="860" cy="50" r="2" style="animation-delay: 1s" />
+  <circle class="star" cx="930" cy="130" r="1.5" style="animation-delay: 1.5s" />
+  <circle class="star" cx="700" cy="30" r="1.5" style="animation-delay: 0.8s" />
+
+  <text class="title" x="500" y="90" text-anchor="middle">Akshay Mishra</text>
+  <text class="subtitle" x="500" y="130" text-anchor="middle">Senior Full-Stack Developer • AI &amp; E-commerce Engineer</text>
+</svg>
