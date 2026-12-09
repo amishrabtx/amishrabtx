@@ -20,6 +20,29 @@
 
 <img src="assets/divider.svg" width="100%" />
 
+<!-- ============ WHAT AI CAN'T REPLACE ============ -->
+<h2 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="32" />
+  What AI Can't Replace
+</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F59E0B&center=true&vCenter=true&width=650&lines=AI+writes+code.+I+deliver+solutions.;AI+is+my+tool%2C+not+my+replacement.;15%2B+years+of+judgment+can't+be+prompted." alt="AI vs human" />
+</p>
+
+| 🧠 Human edge | Why it matters |
+| --- | --- |
+| **15+ years of judgment** | I know which shortcut will break in production and which one is safe, because I've seen both |
+| **Understanding the business** | I turn a client's goal ("sell more", "ship faster") into the right technical plan, not just the code they asked for |
+| **Real-world integrations** | Amazon, Etsy, Wayfair and warehouse APIs fail in ways no doc describes; I've debugged them live |
+| **Client trust & communication** | Clear updates, honest timelines and owning the result, as my client reviews show |
+| **Architecture decisions** | Choosing the stack, data model and trade-offs that a store will live with for years |
+| **Accountability** | When something breaks at 2 AM before a sale, a person who cares fixes it |
+
+<p align="center"><b>I use AI to move faster. Experience decides where to go.</b></p>
+
+<img src="assets/divider.svg" width="100%" />
+
 <!-- ============ ABOUT ============ -->
 <h2>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="32" />
